@@ -18,7 +18,23 @@ This tool helps quickly identify errors, warnings, and patterns to reduce time t
 - Regex
 - CLI-based tool
 
+🔮 Future Improvements
+	•	Add real-time log monitoring
+	•	Export results to JSON
+	•	Integrate with monitoring tools
+
 ## ▶️ Usage
 
 ```bash
 python debug_tool.py logs.txt
+
+
+- Example Output:
+
+Errors found: 15
+Warnings found: 8
+
+Top Issues:
+- Connection timeout (7 times)
+- Authentication failure (5 times)
+
